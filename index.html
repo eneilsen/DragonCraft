@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DragonCraft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="island"></canvas>
+
+  <header id="hud">
+    <div id="hudKeeper" title="Keeper">
+      <canvas id="keeperPic"></canvas>
+      <div class="kinfo"><div><b id="keeperName"></b> <span id="keeperLvl"></span></div><div class="kxp"><div id="keeperXp"></div></div></div>
+    </div>
+    <div id="res"></div>
+    <div class="hud-btns">
+      <button class="hbtn" id="btnCollect" title="Collect all resources">🧺 <span>Collect all</span></button>
+      <button class="hbtn" id="btnQuests" title="Quests">📜</button>
+      <button class="hbtn" id="btnMenu" title="Menu">⚙️</button>
+    </div>
+  </header>
+
+  <aside id="questTracker"></aside>
+
+  <div id="modeBar" class="hidden"><span id="modeText"></span><button class="btn ghost" id="modeCancel">✕ Cancel (Esc)</button></div>
+
+  <nav id="dock"></nav>
+
+  <div id="panelWrap" class="hidden">
+    <div id="panel" class="panel">
+      <div class="panel-head"><h2 id="panelTitle"></h2><button id="panelClose" title="Close">✕</button></div>
+      <div id="panelBody"></div>
+    </div>
+  </div>
+
+  <div id="confirm" class="hidden"></div>
+  <div id="toasts"></div>
+  <div id="intro" class="hidden"></div>
+
+  <script src="js/util.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/genetics.js"></script>
+  <script src="js/dragonArt.js"></script>
+  <script src="js/keeperArt.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/island.js"></script>
+  <script src="js/battle.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
