@@ -9,7 +9,7 @@ Double-click `index.html` to open it in Chrome, Safari, Edge or Firefox. You don
 If you'd rather run it from a local server:
 
 ```bash
-python3 .claude/devserver.py
+python3 -m http.server 8765
 ```
 
 Then open http://localhost:8765.
