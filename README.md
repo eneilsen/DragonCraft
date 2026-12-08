@@ -6,14 +6,6 @@ A dragon-keeper game you play in your browser. Create a male or female keeper, d
 
 Double-click `index.html` to open it in Chrome, Safari, Edge or Firefox. You don't need to install anything. Progress saves automatically in that browser.
 
-If you'd rather run it from a local server:
-
-```bash
-python3 -m http.server 8765
-```
-
-Then open http://localhost:8765.
-
 ## What's in the game
 
 - **Keeper**: male or female, with skin tone, hair, eyes, outfit, beard and scar options.
